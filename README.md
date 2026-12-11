@@ -1,8 +1,6 @@
 <img width="2532" height="1338" alt="image" src="https://github.com/user-attachments/assets/f0e5b62e-7643-4410-a769-d498a07a50f4" /># 日本絶景旅（Japan Scenic Travel）
 公開URL
 https://masamasatositosi.github.io/japan-travel-guide/
-トップページ
-<img width="2532" height="1338" alt="image" src="https://github.com/user-attachments/assets/8ac55327-d554-41dc-a12e-af9f35172d41" />
 
 ## 1. プロジェクト概要
 
